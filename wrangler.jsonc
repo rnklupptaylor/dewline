@@ -4,6 +4,9 @@
   "assets": {
     "directory": "./build/deploy"
   },
+  "workers_dev": true,
+  // Own address; the workers.dev address above keeps working.
+  "routes": [{ "pattern": "dewline.tinymatter.app", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }

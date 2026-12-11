@@ -4,7 +4,7 @@ Dewline is a 3D teaching app for capillary condensation in an optical humidity s
 
 | Branch | Cloudflare address |
 | --- | --- |
-| `main` | https://dewline.ipt-apps.workers.dev/ |
+| `main` | https://dewline.tinymatter.app/ |
 | `dev` | https://dev-dewline.ipt-apps.workers.dev/ |
 
 ![Dewline's opening view with six filled arrays](docs/screenshot.jpg)
